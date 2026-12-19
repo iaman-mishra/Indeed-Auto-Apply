@@ -63,7 +63,7 @@ an AI education platform and co-built a production Voice AI platform.
 | Current employer | 75Way Technologies Pvt Ltd |
 | Current role | Associate Software Development Engineer |
 | Employment start date | June 2025 |
-| Total experience | ~1 year 5 months (as of November 2026) |
+| Total experience | ~1 year 6 months (as of December 2026) |
 | Current CTC baseline | ₹3.6 LPA fixed, excluding ESOPs/bonus |
 | Notice period | 30 days |
 | Immediate joiner | No; can join in 30 days |
@@ -239,8 +239,8 @@ Do not use a fixed response, a fixed project, or a fixed set of achievements.
   project URL is verified, use the GitHub profile in Section 1. Never invent a
   repository or deep link.
 - For per-skill experience, derive the answer from verified evidence. The
-  current role provides about **1 year 5 months** of production evidence as of
-  November 2026 for the full-stack work explicitly described there (FastAPI,
+  current role provides about **1 year 6 months** of production evidence as of
+  December 2026 for the full-stack work explicitly described there (FastAPI,
   PostgreSQL, REST APIs, caching, and asynchronous workflows). The resume
   explicitly supports **1+ years** of AI-powered product experience. Do not
   assign a more precise duration to a named technology (for example Pipecat,
@@ -262,7 +262,7 @@ For an Indeed “you do not meet requirements / Apply anyway” screen, choose
 
 - Proceed for a soft skill-years mismatch where the underlying skill is real
   experience (for example, the employer asks for three years of Python or
-  Node.js and the candidate has roughly 1–1.5 years of production work).
+  Node.js and the candidate has roughly 1.5 years of production work).
 - Pause or skip for a current-residence gate, unmet citizenship/authorization,
   a total-experience minimum more than double the current total, or another
   hard factual mismatch.
